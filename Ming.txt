@@ -1,5 +1,5 @@
 ! Title: Ming
-! Description: DNS过滤
+! Description: AdGuardDNS过滤
 ! Homepage: https://github.com/Nullbytename/Ming
 #快对
 ||maplehaze.cn^
@@ -393,6 +393,7 @@
 ||ad-*.oceanengine.com^
 ||v5-se-zjjxtc-novelapp.fqnovelvod.com^
 ||v9-novelapp.fqnovelvod.com^
+||adx-fb.wandoujia.com^
 ||adx-*.wandoujia.com^
 @@||apmplus.volces.com^
 ||adashx.ut.cainiao.com^
@@ -532,6 +533,8 @@
 ||roiplusad.com^
 ||ssp-track.adn-plus.com.cn^
 ||adn-plus.com.cn^
+||multi-az-ad.kuaishou.com^
+||ad.kuaishou.com^
 #v11-reading-ad.qznovelvod.com
 #v26-reading-ad.qznovelvod.com
 #v3-reading-ad.qznovelvod.com
