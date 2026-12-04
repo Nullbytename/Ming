@@ -535,6 +535,13 @@
 ||adn-plus.com.cn^
 ||multi-az-ad.kuaishou.com^
 ||ad.kuaishou.com^
+||ctcc.tencent.gslb.adqtt.net^
+||cpc-service-square.iggrowth.cn^
+||iggrowth.cn^
+||mobads.baidu.com^
+||mobads-pre-config.cdn.bcebos.com^
+||mobads-logs.baidu.com^
+||v26-reading-video.fqnovelvod.com^
 #v11-reading-ad.qznovelvod.com
 #v26-reading-ad.qznovelvod.com
 #v3-reading-ad.qznovelvod.com
