@@ -1,5 +1,5 @@
-! Title: Ming
-! Description: AdGuardDNS过滤
+! Title: Ming 广告拦截规则
+! Description: AdGuard DNS过滤
 ! Homepage: https://github.com/Nullbytename/Ming
 #快对
 ||maplehaze.cn^
@@ -495,7 +495,7 @@
 ||acs.youku.com^
 @@||tracker.xiaomixiaoai.com^
 ||dsp.ads.umeng.com^
-||adx-track.adn-plus.com.cn^
+||ads.umeng.com^
 ||trrs-adp.2345.com^
 ||ttwifi.net^
 ||ad.mcloud.139.com^
@@ -526,22 +526,25 @@
 ||advert.58.com^
 ||adsdk.music.163.com^
 ||adsfile.kugou.com^
-||ad-api.adn-plus.com.cn^
 ||adx.fyadx.com^
 ||fyadx.com^
 ||adx.roiplusad.com^
 ||roiplusad.com^
+||adx-track.adn-plus.com.cn^
+||ad-api.adn-plus.com.cn^
 ||ssp-track.adn-plus.com.cn^
 ||adn-plus.com.cn^
 ||multi-az-ad.kuaishou.com^
 ||ad.kuaishou.com^
 ||ctcc.tencent.gslb.adqtt.net^
+||adqtt.net^
 ||cpc-service-square.iggrowth.cn^
 ||iggrowth.cn^
 ||mobads.baidu.com^
 ||mobads-pre-config.cdn.bcebos.com^
 ||mobads-logs.baidu.com^
 ||v26-reading-video.fqnovelvod.com^
+||pangolin-sdk-toutiao.com^
 #v11-reading-ad.qznovelvod.com
 #v26-reading-ad.qznovelvod.com
 #v3-reading-ad.qznovelvod.com
