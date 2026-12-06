@@ -75,7 +75,7 @@
 ||owads.audioadx.com^
 ||audioadx.com^
 #
-||*-ad-*.diwodiwo.xyz^
+||ad-*.diwodiwo.xyz^
 #酷狗音乐
 ||coolgz.kugou.com^
 ||openapicdnretry.kugou.com^
