@@ -1,5 +1,5 @@
 
-[我的广告拦截规则](https://raw.githubusercontent.com/Nullbytename/Ming/main/Ming.txt)
+[我的广告拦截规则](https://raw.githubusercontent.com/Nullbytename/Nullbytename/main/Nullbytename.txt)
 
 
 我推荐些规则：
