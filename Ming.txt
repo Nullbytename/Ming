@@ -5,8 +5,8 @@
 ||maplehaze.cn^
 ||mnt.hyzhihe.com^
 ||m.ctrip.com^
-||ad.aiyituo.com^
 ||aiyituo.com^
+||ad.aiyituo.com^
 ||rcv.aiyituo.com^
 ||cdn.aiyituo.com^
 ||contentcenter-drcn.dbankcdn.cn^
@@ -15,6 +15,7 @@
 ||m.magicacid.cn^
 ||magicacid.cn^
 ||ad-track.jmedium.cn^
+||ad-*.jmedium.cn^
 ||report.jmedium.cn^
 ||jmedium.cn^
 ||voiceads.cn^
@@ -35,8 +36,10 @@
 ||apis.xayabx.com^
 ||mpic.uncletalk.com^
 ||bd-cdn.halomobi.com^
+||adx.halomobi.com^
+||halomobi.com^
 ||v66-ad.ndcjl.com^
-||*-ad.ndcjl.com^
+||ad.ndcjl.com^
 ||gungnir.xiaojukeji.com^
 ||apm-volcano.zuoyebang.com^
 ||promotion-partner.kuaishou.com^
@@ -83,15 +86,15 @@
 ||pigeoncdn.kugou.com^
 ||pigeonretry.service.kugou.com^
 #中国电信
-|||appgoadsz.189.cn^
+||appgoadsz.189.cn^
 @@||bkappad.189.cn^
 #WiFi万能钥匙
 ||dsplog-adnet.vivo.com.cn^
 ||adx-ad-prod.wkanx.com^
+||ad.wkanx.com^
 ||p66-ad.adkwai.com^
 ||adkwai.com^
 ||ad.wifi.com^
-||ad.wkanx.com^
 #番茄小说
 @@||security.snssdk.com^
 @@||log.snssdk.com^
@@ -158,14 +161,11 @@
 ||adx-*.com^
 ||adx-*.cn^
 ||ad.mobisummer.com^
-||ad.oceanengine.com^
 ||adx.iqiyi.com^
 ||ad.weixin.qq.com^
 ||admin.shuzilm.cn^
 ||ad.qq.com^
 ||ads.privacy.qq.com^
-||adx.halomobi.com^
-||adwangmai.com^
 ||abe.ymmiyun.com^
 ||ads.microsoft.com^
 ||ada.baidu.com^
@@ -214,8 +214,8 @@
 ||dxwap.com^
 ||qqad.com.cn^
 ||ad.bilibili.com^
-||*-ad-sign.byteimg.com^
-||*-ad.byteimg.com^
+||ad-*.byteimg.com^
+||ad.byteimg.com^
 ||dspsdk.pinduoduo.com^
 ||toponad.com^
 ||tianmu.mobi^
@@ -233,13 +233,14 @@
 @@||statics.woozooo.com^
 ||mktm.jd.com^
 ||e-ad-monitor.huya.com^
+||ad-*.huya.com^
 ||5tmovice.com^
 ||5tmobi.cn^
 ||j.jxcn.cn^
 ||ad.com^
 ||adsoftheworld.com^
-||*-ad.bj.bcebos.com^
 ||ad.bj.bcebos.com^
+||ad.*.bcebos.com^
 ||toutiao1.jxcn.cn^
 ||imgcdn.toutiaoyule.com^
 ||mon.toutiao.com^
@@ -257,7 +258,6 @@
 ||29adw.com^
 ||e.163.com^
 ||e.oppo.com^
-||voiceads.cn^
 ||ssdk-sg.pangle.io^
 ||adfurikun.jp^
 ||sdk-events.inner-active.mobi^
@@ -279,7 +279,7 @@
 ||ug-data.mihoyo.com^
 ||delivery-data.dewu.com^
 ||line3-adscore-api.biligame.net^
-||adscore-api.biligame.net^
+||adscore-*.biligame.net^
 ||unet.ucweb.com^
 ||ad-*.37.com.cn^
 ||adxcb.tjlanzhi.com.cn^
@@ -287,7 +287,6 @@
 ||image.uczzd.cn^
 ||*-reading-ad.qznovelvod.com^
 ||ad.qznovelvod.com^
-||*-ad.searchpstatp.com^
 ||ad.searchpstatp.com^
 ||tr.byteurl.cn^
 ||gecko5-hl.zijieapi.com^
@@ -306,7 +305,9 @@
 ||zlink-hl.toutiao.com^
 ||image.muge.info^
 ||business-ad.cdn-go.cn^
+||ad.cdn-go.cn^
 ||optimus-ads-ykx.amap.com^
+||ads-*.amap.com^
 @@||tdsdk.cpatrk.net^
 ||landintheair.com^
 ||ma.zijieapi.com^
@@ -367,6 +368,7 @@
 ||sdk-ab-config-cdn.yunxish.com^
 ||cusky.cn^
 ||adx.xlqeai.com^
+||adx.xlqeai.*.cn^
 ||req.adx.xlqeai.com^
 ||req.adx.xlqeai.cusky.cn^
 ||v5-ex-novelapp.fqnovelvod.com^
@@ -390,6 +392,8 @@
 @@||openlog.tapapis.cn^
 @@||gid.tapapis.cn^
 @@||yun.duiba.com.cn^
+||oceanengine.com^
+||ad.oceanengine.com^
 ||ad-*.oceanengine.com^
 ||v5-se-zjjxtc-novelapp.fqnovelvod.com^
 ||v9-novelapp.fqnovelvod.com^
@@ -433,7 +437,6 @@
 ||service.wangwo.net^
 ||wangwo.net^
 ||wangwo.com^
-||halomobi.com^
 ||syh.yukeweb.com^
 ||content-understand-strategy.sm.cn^
 ||ocpx.mktad.cn^
@@ -445,7 +448,6 @@
 ||cdn-api-auth.zztfly.com^
 ||imagex-settings.volcimagex.net^
 ||csjplatform.com^
-||oceanengine.com^
 @@||game.weixin.qq.com^
 ||bridgeads.massx.com^
 ||adn.tapapis.cn^
@@ -496,7 +498,6 @@
 @@||tracker.xiaomixiaoai.com^
 ||dsp.ads.umeng.com^
 ||ads.umeng.com^
-||trrs-adp.2345.com^
 ||ttwifi.net^
 ||ad.mcloud.139.com^
 @@||e.tapdb.net^
