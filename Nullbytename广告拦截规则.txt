@@ -1,6 +1,6 @@
-! Title: 广告拦截规则
+! Title: Nullbytename广告拦截规则
 ! Description: AdGuard DNS过滤
-! Homepage: https://github.com/Nullbytename/Ming
+! Homepage: https://github.com/Nullbytename/Nullbytename
 #快对
 ||maplehaze.cn^
 ||mnt.hyzhihe.com^
