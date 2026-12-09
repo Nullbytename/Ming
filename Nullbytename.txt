@@ -319,10 +319,12 @@
 ||igexin.com^
 ||getui.com^
 ||getui.net^
+||getui.cn^
+||gepush.com^
+||jpush.io^
 ||jpush.cn^
 ||push.cn^
 ||51y5.net^
-||gepush.com^
 ||metrics-ad-drcn.dt.hihonorcloud.com^
 ||profile.z.qingting.fm^
 ||xpis-xcdn.youku.com^
@@ -546,6 +548,8 @@
 ||mobads-logs.baidu.com^
 ||v26-reading-video.fqnovelvod.com^
 ||pangolin-sdk-toutiao.com^
+||admin.hzjizhun.cn^
+
 #v11-reading-ad.qznovelvod.com
 #v26-reading-ad.qznovelvod.com
 #v3-reading-ad.qznovelvod.com
