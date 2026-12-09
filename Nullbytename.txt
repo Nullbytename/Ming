@@ -237,6 +237,7 @@
 ||5tmovice.com^
 ||5tmobi.cn^
 ||j.jxcn.cn^
+||jxcn.cn^
 ||ad.com^
 ||adsoftheworld.com^
 ||ad.bj.bcebos.com^
@@ -244,7 +245,6 @@
 ||toutiao1.jxcn.cn^
 ||imgcdn.toutiaoyule.com^
 ||mon.toutiao.com^
-||jxcn.cn^
 ||mon.snssdk.com^
 ||*-orange.byteorg.com^
 ||ads-acc.qqbrowser.qq.com^
