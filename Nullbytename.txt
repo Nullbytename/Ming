@@ -77,12 +77,13 @@
 #
 ||ad-*.diwodiwo.xyz^
 #酷狗音乐
+#||mdpfilebssdlbig.kugou.com^
 ||coolgz.kugou.com^
 ||openapicdnretry.kugou.com^
+||adsfile.kugou.com^
 ||adsfile20.bssdlbig.kugou.com^
 ||adsfile*.bssdlbig.kugou.com^
 ||pigeon.service.kugou.com^
-||mdpfilebssdlbig.kugou.com^
 ||pigeoncdn.kugou.com^
 ||pigeonretry.service.kugou.com^
 #中国电信
@@ -528,7 +529,6 @@
 ||weliads.com^
 ||advert.58.com^
 ||adsdk.music.163.com^
-||adsfile.kugou.com^
 ||adx.fyadx.com^
 ||fyadx.com^
 ||adx.roiplusad.com^
